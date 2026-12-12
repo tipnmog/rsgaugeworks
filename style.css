@@ -138,7 +138,7 @@ body {
     background-color: #666;
     color: #fff;
 }
-.bordered-box {
+.bordered-box{
     border: 2px solid #333333; /* width | style | color */
     padding: 16px;             /* space between text and border */
     border-radius: 8px;        /* optional: rounds the corners */
